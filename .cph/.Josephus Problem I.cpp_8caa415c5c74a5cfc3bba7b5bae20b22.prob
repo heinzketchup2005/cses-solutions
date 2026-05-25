@@ -1,0 +1,1 @@
+{"name":"Local: Josephus Problem I","url":"c:\\Users\\Shambhavi\\Desktop\\cses-solutions\\Josephus Problem I.cpp","tests":[{"id":1778596711211,"input":"7","output":"2 4 6 1 5 3 7"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Shambhavi\\Desktop\\cses-solutions\\Josephus Problem I.cpp","group":"local","local":true}
